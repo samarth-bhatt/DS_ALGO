@@ -151,6 +151,7 @@ Clear and concise solutions to LeetCode and GFG problems
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0278-first-bad-version) |
 | [0719-find-k-th-smallest-pair-distance](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0719-find-k-th-smallest-pair-distance) |
 | [0789-kth-largest-element-in-a-stream](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0789-kth-largest-element-in-a-stream) |
 | [2006-find-the-student-that-will-replace-the-chalk](https://github.com/samarth-bhatt/DS_ALGO/tree/master/2006-find-the-student-that-will-replace-the-chalk) |
@@ -254,4 +255,8 @@ Clear and concise solutions to LeetCode and GFG problems
 |  |
 | ------- |
 | [1570-final-prices-with-a-special-discount-in-a-shop](https://github.com/samarth-bhatt/DS_ALGO/tree/master/1570-final-prices-with-a-special-discount-in-a-shop) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
