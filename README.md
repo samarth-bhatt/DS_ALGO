@@ -193,6 +193,7 @@ Clear and concise solutions to LeetCode and GFG problems
 | [0500-keyboard-row](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0500-keyboard-row) |
 | [0664-strange-printer](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0664-strange-printer) |
 | [1537-maximum-score-after-splitting-a-string](https://github.com/samarth-bhatt/DS_ALGO/tree/master/1537-maximum-score-after-splitting-a-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/samarth-bhatt/DS_ALGO/tree/master/1796-second-largest-digit-in-a-string) |
 | [2727-number-of-senior-citizens](https://github.com/samarth-bhatt/DS_ALGO/tree/master/2727-number-of-senior-citizens) |
 | [3447-clear-digits](https://github.com/samarth-bhatt/DS_ALGO/tree/master/3447-clear-digits) |
 | [3453-generate-binary-strings-without-adjacent-zeros](https://github.com/samarth-bhatt/DS_ALGO/tree/master/3453-generate-binary-strings-without-adjacent-zeros) |
@@ -214,6 +215,7 @@ Clear and concise solutions to LeetCode and GFG problems
 | [0500-keyboard-row](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0500-keyboard-row) |
 | [0893-all-nodes-distance-k-in-binary-tree](https://github.com/samarth-bhatt/DS_ALGO/tree/master/0893-all-nodes-distance-k-in-binary-tree) |
 | [1752-arithmetic-subarrays](https://github.com/samarth-bhatt/DS_ALGO/tree/master/1752-arithmetic-subarrays) |
+| [1796-second-largest-digit-in-a-string](https://github.com/samarth-bhatt/DS_ALGO/tree/master/1796-second-largest-digit-in-a-string) |
 | [2306-create-binary-tree-from-descriptions](https://github.com/samarth-bhatt/DS_ALGO/tree/master/2306-create-binary-tree-from-descriptions) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/samarth-bhatt/DS_ALGO/tree/master/2581-divide-players-into-teams-of-equal-skill) |
 | [3501-delete-nodes-from-linked-list-present-in-array](https://github.com/samarth-bhatt/DS_ALGO/tree/master/3501-delete-nodes-from-linked-list-present-in-array) |
